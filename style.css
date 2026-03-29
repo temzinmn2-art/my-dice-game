@@ -55,7 +55,7 @@ body {
     text-align: center;
     text-transform: uppercase;
     letter-spacing: 2px;
-    font-weight: 100;
+    font-weight: 300;
     margin-top: 20px;
     margin-bottom: 10px;
     position: relative;
@@ -69,8 +69,8 @@ body {
     margin-bottom: 130px;
 }
 
-.active { background-color: #f7f7f7; }
-.active .player-name { font-weight: 300; }
+.active { background-color: #d6d4d4; }
+.active .player-name { font-weight: 600; }
 
 .active .player-name::after {
     content: "\2022";
